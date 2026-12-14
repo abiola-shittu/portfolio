@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abiola Shittu | Creative Strategist Portfolio</title>
+<meta name="description" content="Abiola Shittu, creative strategist and direct-response copywriter for DTC brands in health, wellness and pet food.">
+<meta property="og:title" content="Abiola Shittu | Creative Strategist Portfolio">
+<meta property="og:description" content="Meta ad creative, campaign results and copywriting for DTC brands.">
+<meta property="og:image" content="img/p08_105.jpg">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+
+<meta name="claude:search" content="A phone-friendly creative portfolio for a creative strategist and direct-response copywriter. Visitors scroll through an intro, work experience, campaign results and swipeable galleries of Meta static ads grouped by category, then open links to scripts, landing pages and copy samples. Warm cream and chocolate brown styling with script headings, like a personal portfolio website or online CV.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Pinyon+Script&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a personal portfolio, warm and confident
+   IDEA her own Canva folder-tab portfolio, refolded into a phone-length scroll
+   PICTURE the ads themselves, in swipeable rows by category
+   COLOUR cream ground, sand panels, chocolate ink, caramel accent (her template)
+   TYPE Pinyon Script + Anton display, Poppins text
+   LAYOUT one column on phone; on laptop the same column widens to 1100 with two-up blocks */
+:root{color-scheme:light;--bg:#fbf6ef;--sand:#e8dccb;--sand2:#efe5d7;--choc:#2e1f17;--car:#7a4a1a;--car2:#a36a32;--ink:#2e1f17;--mute:#5e4a3b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+section{padding-block:36px}
+.script{font-family:'Pinyon Script',cursive;font-weight:400;line-height:1}
+.bold{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+h2{margin:0 0 18px;font-size:clamp(40px,9vw,58px);display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;color:var(--choc)}
+h2 .script{color:var(--car)}
+h2 .bold{font-size:.72em}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:14px;font-weight:500;padding:7px 14px;border-radius:99px;background:var(--sand2);color:var(--choc);white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--choc);color:var(--bg)}
+/* hero folder */
+.hero{padding-top:20px;padding-bottom:8px}
+.folder{position:relative;margin-top:34px}
+.tab{position:absolute;top:-30px;left:0;width:46%;height:46px;background:var(--sand);border-radius:22px 22px 0 0}
+.tab2{position:absolute;top:-18px;right:14%;width:30%;height:40px;background:var(--car);border-radius:20px 20px 0 0}
+.cover{position:relative;background:var(--choc);color:var(--bg);border-radius:0 26px 26px 26px;padding:30px 24px 26px;overflow:hidden}
+.cover .script{font-size:clamp(52px,13vw,84px);color:#e9d8c2}
+.cover .bold{font-size:clamp(64px,19vw,150px);margin-top:-4px}
+.clip{position:absolute;right:22px;top:-8px;width:22px;height:78px;border:4px solid var(--bg);border-radius:12px}
+.cover p{margin:16px 0 0;font-size:17px;max-width:34ch;color:#f3e7d8}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:14px;font-weight:500;padding:10px 16px;border-radius:99px;background:var(--car);color:#fff}
+.chip.ghost{background:transparent;border:1.5px solid #8b6a52;color:#f3e7d8}
+.chip:hover{filter:brightness(1.12)}
+/* about */
+.about{display:grid;gap:18px}
+.photo{background:var(--sand);border-radius:24px;padding:12px}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:16px;border:2px solid var(--car)}
+.pills{display:grid;gap:10px}
+.pill{background:var(--choc);color:#f3e7d8;border-radius:14px;padding:14px 18px;font-weight:500}
+.about .lead{font-size:17px;margin:0 0 16px}
+@media(min-width:720px){.about{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start}.photo{grid-column:2;grid-row:1/span 2}}
+/* experience */
+.panel{background:var(--sand);border-radius:26px;padding:24px 22px}
+.role{font-weight:600;color:var(--car);margin:0 0 4px}
+.panel h3{margin:0 0 12px;font-size:20px;line-height:1.3}
+.panel p{margin:0 0 12px;color:var(--mute)}
+.panel p:last-child{margin-bottom:0}
+/* results */
+.camp{margin:0 0 18px;color:var(--mute)}
+.camp b{color:var(--choc)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:var(--choc);color:#f3e7d8;border-radius:18px;padding:18px 16px}
+.stat .n{font-family:Anton,Impact,sans-serif;font-size:clamp(34px,10vw,48px);line-height:1;color:#fff;white-space:nowrap}
+.stat .l{font-size:14px;margin-top:6px}
+.stat.hi{background:var(--car)}
+.stat.wide{grid-column:1/-1}
+@media(min-width:720px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat.wide{grid-column:span 2}}
+.notes{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.notes li{background:var(--sand2);border-radius:14px;padding:14px 16px;color:var(--mute)}
+/* testimonial */
+.timg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:26px;box-shadow:0 10px 30px rgba(46,31,23,.12)}
+.tcard{position:relative;background:#fff;border-radius:26px;padding:30px 22px 24px;border:1.5px solid var(--sand)}
+.tcard::before{content:"\201C";position:absolute;left:16px;top:-6px;font:400 110px/1 Georgia,serif;color:var(--car2);opacity:.3}
+.tcard blockquote{margin:22px 0 22px;font-size:18px;line-height:1.65;color:var(--choc)}
+.tby{display:flex;align-items:center;gap:14px}
+.tmono{flex:none;width:58px;height:58px;border-radius:50%;background:var(--choc);border:4px solid var(--car2);color:#fff;display:grid;place-items:center;font-weight:600;font-size:19px;letter-spacing:.04em}
+.tby b{display:block;font-size:17px}
+.tby span{font-size:14px;color:var(--mute)}
+/* work */
+.cat{margin-top:30px}
+.cathead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}
+.cathead h3{margin:0;font-family:'Pinyon Script',cursive;font-weight:400;font-size:44px;line-height:1;color:var(--car)}
+.cathead p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.arrows{display:flex;gap:6px;flex:none}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--choc);background:transparent;color:var(--choc);font-size:18px;cursor:pointer}
+.arrows button:hover{background:var(--choc);color:var(--bg)}
+.row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin;scrollbar-color:var(--car2) transparent}
+.row button{flex:none;scroll-snap-align:start;padding:0;border:0;background:var(--sand);border-radius:16px;overflow:hidden;cursor:zoom-in;height:clamp(300px,62vw,420px)}
+.row img{display:block;height:100%;width:auto}
+.count{font-size:13px;color:var(--mute);margin-top:4px}
+.more{display:inline-block;margin-top:8px;font-weight:600;color:var(--car)}
+/* video */
+.vid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px}
+.vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#000}
+.vid button{padding:0;border:0;border-radius:18px;overflow:hidden;background:#000;cursor:zoom-in;position:relative}
+.vid img{display:block;width:100%;height:100%;object-fit:cover}
+.vid button::after{content:"";position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(46,31,23,.75) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23fff'/%3E%3C/svg%3E") center/26px no-repeat}
+/* others */
+.groups{display:grid;gap:14px}
+@media(min-width:720px){.groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.group{background:var(--sand);border-radius:22px;padding:20px 18px}
+.group h3{margin:0 0 12px;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;letter-spacing:.02em}
+.group a{display:flex;justify-content:space-between;align-items:center;gap:10px;text-decoration:none;background:var(--choc);color:#f3e7d8;border-radius:12px;padding:12px 16px;margin-top:8px;font-weight:500;min-height:44px}
+.group a::after{content:"\2197";color:#e0b98c}
+.group a:hover{background:var(--car)}
+/* contact */
+.end{background:var(--choc);color:#f3e7d8;border-radius:26px;padding:30px 22px;margin-bottom:28px}
+.end .script{font-size:clamp(46px,12vw,72px);color:#e9d8c2}
+.end .bold{font-size:clamp(40px,11vw,72px);color:#fff;margin-top:4px}
+.end p{margin:18px 0 0;font-size:17px}
+.end .addr{font-size:15px;color:#d9c6b0;margin-top:14px;overflow-wrap:anywhere}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:20;background:rgba(20,13,9,.94);display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px calc(env(safe-area-inset-bottom,0px) + 14px)}
+#lb[hidden]{display:none}
+#lb .top{display:flex;justify-content:space-between;align-items:center;color:#f3e7d8;font-size:14px}
+#lb img{max-width:100%;max-height:100%;margin:auto;display:block;object-fit:contain;border-radius:10px}
+#lb .ctl{display:flex;justify-content:center;gap:14px}
+#lb button{width:48px;height:48px;border-radius:50%;border:0;background:#f3e7d8;color:var(--choc);font-size:20px;cursor:pointer}
+</style>
+
+<nav><div class="wrap">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#results">Results</a><a href="#testimonial">Testimonial</a><a href="#work">My work</a><a href="#video">Video ads</a><a href="#others">More work</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="wrap hero">
+<div class="folder"><div class="tab"></div><div class="tab2"></div>
+<div class="cover"><div class="clip"></div>
+<div class="script">Creative</div>
+<div class="bold">Portfolio</div>
+<p>Abiola Shittu. Creative strategist and direct-response copywriter for ecommerce brands.</p>
+<div class="who"><a class="chip" href="#work">See my work</a><a class="chip ghost" href="#contact">Contact me</a></div>
+</div></div>
+</header>
+
+<section id="about" class="wrap">
+<div class="about">
+<div><h2><span class="script">About</span><span class="bold">Me</span></h2>
+<p class="lead">Hi, I’m Abiola. I write and direct paid social creative for DTC brands, especially in health, wellness, and pet food. Every campaign starts with customer psychology. From there, I build the hooks, concepts and copy that turn that insight into ads people stop for.</p></div>
+<div class="photo"><img src="img/p03_601.jpg" alt="Portrait of Abiola Shittu"></div>
+<div><h2 style="font-size:clamp(34px,7vw,46px);margin-bottom:12px"><span class="script">My</span><span class="bold">Skills</span></h2>
+<div class="pills"><div class="pill">Creative Strategy</div><div class="pill">DTC Ad Copywriting</div><div class="pill">Static Ad Expert</div></div></div>
+</div>
+</section>
+
+<section id="experience" class="wrap">
+<h2><span class="script">Work</span><span class="bold">Experience</span></h2>
+<div class="panel">
+<p class="role">Creative Strategist | Adsome</p>
+<h3>Meta Paid Social for DTC Brands across Health, Wellness and Pet Nutrition</h3>
+<p>I develop direct-response creative strategies and Meta ad concepts for DTC brands, turning customer psychology, audience research and product positioning into advertising concepts designed to drive conversions.</p>
+<p>My role covers audience and competitor research, identifying customer pain points and purchase motivations, developing creative angles, hooks and messaging, and translating these into static ad concepts and visual directions. I also build brand DNA documents and creative briefs, engineer AI image-generation prompts using Nano Banana and Higgsfield, oversee creative quality control and analyse ad-level performance to inform creative iterations.</p>
+</div>
+</section>
+
+<section id="results" class="wrap">
+<h2><span class="script">Nutriment</span><span class="bold">Campaign Results</span></h2>
+<div class="stats">
+<div class="stat"><div class="n">377</div><div class="l">purchases generated</div></div>
+<div class="stat"><div class="n">£7.59</div><div class="l">cost per purchase</div></div>
+<div class="stat"><div class="n">9.38x</div><div class="l">Meta-reported ROAS</div></div>
+<div class="stat"><div class="n">£2,860</div><div class="l">in ad spend</div></div>
+<div class="stat hi wide"><div class="n">12.86x</div><div class="l">Meta ROAS on top-performing concepts, at £5.89 per purchase</div></div>
+<div class="stat wide"><div class="n">3.62x</div><div class="l">ROAS on an independent Triple Whale cross-check of one concept</div></div>
+</div>
+<ul class="notes"><li>Analysed ad-level results to identify winning creative directions, evaluate weaker concepts and inform structured revision tests.</li></ul>
+</section>
+
+<section id="testimonial" class="wrap">
+<img class="timg" src="img/testimonial.jpg" width="1080" height="1920" alt="Testimonial from Carl Ström, Adsome: Abiola is fast, sharp and a real pleasure to work with. She makes great work quickly and she takes feedback well and makes it better. She cares about the details when the instructions are clear. I’d happily recommend her to anyone who needs beautiful, thoughtful AI imagery and work.">
+</section>
+
+<section id="work" class="wrap">
+<h2><span class="script">My</span><span class="bold">Work</span></h2>
+<p class="camp" style="margin:0">Meta static ads across pet food, health and wellness. Swipe each row, tap any ad to see it full size.</p>
+<a class="more" href="https://drive.google.com/drive/folders/1QgXiMLJ8eoANHOooTizAI902Y7KY9JDu?usp=sharing" target="_blank" rel="noopener">See all my work in Google Drive ↗</a>
+<div id="cats"></div>
+</section>
+
+<section id="video" class="wrap">
+<h2><span class="script">Video</span><span class="bold">Ads</span></h2>
+<p class="camp">These video ads are for Nutriment pet food. Tap to play with sound.</p>
+<div class="vid" id="vids"></div>
+</section>
+
+<section id="others" class="wrap">
+<h2><span class="script">More</span><span class="bold">Work</span></h2>
+<p class="camp">Scripts, landing pages and copy samples. Each opens in a new page.</p>
+<div class="groups">
+<div class="group"><h3>Nusapure</h3>
+<a href="https://drive.google.com/drive/folders/1qyx7ROV_OQXC1HCgdNZwyUJfrhiHudBu?usp=sharing" target="_blank" rel="noopener">Static ads</a>
+<a href="https://docs.google.com/document/d/17YvJroBLhWPp_IJMf-7MUQ9jsohrF4YUQLc2TXEim0M/edit?usp=sharing" target="_blank" rel="noopener">Video ad script</a></div>
+<div class="group"><h3>Vimerson Health</h3>
+<a href="https://drive.google.com/file/d/11kreAYNhqm0vMZmxLws1l_YgOrr-wJ4J/view?usp=sharing" target="_blank" rel="noopener">Static ads</a>
+<a href="https://docs.google.com/document/d/1rgR8KOo0jaUQnV-1UjY-Ep53ALUIwIIj5Ba6AXguZSc/edit?usp=sharing" target="_blank" rel="noopener">Video ad script</a>
+<a href="https://claude.ai/public/artifacts/630b69c2-07ca-4997-9820-afdcf693f841" target="_blank" rel="noopener">Landing page / PDP 1</a>
+<a href="https://claude.ai/public/artifacts/45886e2e-9295-4d4c-b598-898186a9d96f" target="_blank" rel="noopener">Landing page / PDP 2</a>
+<a href="https://docs.google.com/document/d/1ZxNf6zWUVG7lGJCiJ40gUnOM5hyOHJyQy6E0h-SUMxA/edit?usp=sharing" target="_blank" rel="noopener">Copy</a></div>
+<div class="group"><h3>Copywriting</h3>
+<a href="https://docs.google.com/document/d/15eIOOR0Fu93fK5OqZsKlkc0u9ddxX51doS0glqp0O88/edit?usp=sharing" target="_blank" rel="noopener">Sales letter</a>
+<a href="https://www.canva.com/design/DAGpQLw9vnE/0bJyAKov6FydD578Tl502g/view?utm_content=DAGpQLw9vnE&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=uniquelinks&amp;utlId=h61c6d6c73c" target="_blank" rel="noopener">E-commerce coach</a>
+<a href="https://docs.google.com/document/d/1E3Uxpql7z7amPtQ2UFYqX8Q__XgGvP92Aq1Bp6nLcA8/edit?usp=sharing" target="_blank" rel="noopener">FB &amp; IG ads</a>
+<a href="https://docs.google.com/document/d/1-wFhlCDiMyqX2euLvFE8FtqRIp00_eL_TFuKHPXhxIk/edit?usp=sharing" target="_blank" rel="noopener">Email copy</a></div>
+</div>
+</section>
+
+<section id="contact" class="wrap">
+<div class="end">
+<div class="script">Ready to turn</div>
+<div class="bold">your traffic into customers?</div>
+<p>Let’s talk about your next campaign.</p>
+<div class="who"><a class="chip" href="mailto:abiolashittu95@gmail.com">Email me</a><a class="chip ghost" href="https://www.linkedin.com/in/abiola-shittu-607b47192" target="_blank" rel="noopener">LinkedIn</a></div>
+<p class="addr">abiolashittu95@gmail.com</p>
+</div>
+</section>
+
+<div id="lb" hidden><div class="top"><span id="lbt"></span><button id="lbx" aria-label="Close">✕</button></div><img id="lbi" alt=""><div class="ctl"><button id="lbp" aria-label="Previous">‹</button><button id="lbn" aria-label="Next">›</button></div></div>
+
+<script>
+{
+const CATS=[{"id": "pet", "name": "Pet food", "sub": "Nutriment, premium British raw dog food", "imgs": [["img/p08_105.jpg", 900, 900], ["img/p08_103.jpg", 900, 900], ["img/p08_104.jpg", 648, 1152], ["img/p08_106.jpg", 760, 1344], ["img/p09_112.jpg", 825, 1024], ["img/p09_111.jpg", 760, 1344], ["img/p09_113.jpg", 724, 1280], ["img/p10_117.jpg", 825, 1024], ["img/p10_119.jpg", 724, 1280], ["img/p10_118.jpg", 579, 1024], ["img/p11_124.jpg", 900, 1592], ["img/p11_123.jpg", 724, 1280], ["img/p11_125.jpg", 695, 1229], ["img/p12_130.jpg", 724, 1280], ["img/p12_131.jpg", 760, 1344], ["img/p12_129.jpg", 760, 1344], ["img/p24_246.jpg", 615, 1037], ["img/p24_239.jpg", 524, 701], ["img/p24_243.jpg", 348, 615], ["img/p24_240.jpg", 461, 826], ["img/p24_242.jpg", 743, 922], ["img/p24_241.jpg", 348, 615], ["img/p24_245.jpg", 348, 615], ["img/p24_244.jpg", 543, 960]]}, {"id": "drinks", "name": "Drinks", "sub": "Sodas, hydration and collagen drinks", "imgs": [["img/p07_98.jpg", 608, 1076], ["img/p13_135.jpg", 608, 1076], ["img/p13_136.jpg", 608, 1076], ["img/p13_137.jpg", 577, 577], ["img/p13_138.jpg", 900, 1592], ["img/p13_140.jpg", 456, 807], ["img/p13_139.jpg", 456, 807], ["img/p14_146.jpg", 608, 1076], ["img/p14_147.jpg", 456, 807], ["img/p14_153.jpg", 456, 807], ["img/p14_148.jpg", 456, 807], ["img/p14_149.jpg", 608, 1076], ["img/p14_151.jpg", 648, 1152], ["img/p14_150.jpg", 648, 1152]]}, {"id": "supps", "name": "Supplements", "sub": "Vitamins, fibre and daily wellness", "imgs": [["img/p15_159.jpg", 608, 1076], ["img/p15_160.jpg", 608, 1076], ["img/p15_163.jpg", 456, 807], ["img/p15_161.jpg", 456, 807], ["img/p15_162.jpg", 900, 900], ["img/p16_169.jpg", 608, 1076], ["img/p16_170.jpg", 608, 1076], ["img/p16_172.jpg", 648, 1152], ["img/p16_171.jpg", 900, 900], ["img/p17_177.jpg", 608, 1076], ["img/p17_178.jpg", 900, 900], ["img/p17_180.jpg", 608, 1076], ["img/p17_179.jpg", 900, 900]]}, {"id": "hair", "name": "Hair", "sub": "Scalp oils and hair rituals", "imgs": [["img/p18_185.jpg", 820, 820], ["img/p18_186.jpg", 608, 1076], ["img/p18_188.jpg", 608, 1076], ["img/p18_187.jpg", 900, 900]]}, {"id": "greens", "name": "Greens", "sub": "Daily greens powder", "imgs": [["img/p19_193.jpg", 608, 1076], ["img/p19_194.jpg", 608, 1076], ["img/p19_196.jpg", 608, 1076], ["img/p19_197.jpg", 608, 1076], ["img/p19_195.jpg", 864, 864]]}, {"id": "oats", "name": "Oatmeal", "sub": "Maple tahini oats", "imgs": [["img/p20_202.jpg", 608, 1076], ["img/p20_203.jpg", 608, 1076], ["img/p20_207.jpg", 456, 807], ["img/p20_205.jpg", 608, 1076], ["img/p20_204.jpg", 615, 615], ["img/p20_206.jpg", 456, 807]]}, {"id": "protein", "name": "Protein bar", "sub": "Creatine protein bars", "imgs": [["img/p21_212.jpg", 648, 1152], ["img/p21_216.jpg", 648, 1152], ["img/p21_214.jpg", 608, 1076], ["img/p21_215.jpg", 608, 1076], ["img/p21_213.jpg", 820, 820], ["img/p21_217.jpg", 615, 615]]}, {"id": "skin", "name": "Skincare", "sub": "Sun care and moisturisers", "imgs": [["img/p07_95.jpg", 456, 807], ["img/p22_222.jpg", 608, 1076], ["img/p22_223.jpg", 608, 1076], ["img/p22_225.jpg", 608, 1076], ["img/p22_226.jpg", 608, 1076], ["img/p22_224.jpg", 864, 1536], ["img/p23_231.jpg", 608, 1076], ["img/p23_232.jpg", 608, 1076], ["img/p23_233.jpg", 608, 1076], ["img/p23_234.jpg", 760, 1344]]}];
+const VIDS=[["vid/nutriment-video-1.mp4","vid/poster-1.jpg"],["vid/nutriment-video-2.mp4","vid/poster-2.jpg"]];
+const box=document.getElementById('cats');
+box.innerHTML=CATS.map(c=>`<div class="cat" id="w-${c.id}"><div class="cathead"><div><h3>${c.name}</h3><p>${c.sub} · ${c.imgs.length} ads</p></div><div class="arrows"><button data-d="-1" aria-label="Previous">‹</button><button data-d="1" aria-label="Next">›</button></div></div><div class="row" tabindex="0">${c.imgs.map((m,i)=>`<button data-c="${c.id}" data-i="${i}" aria-label="Open ${c.name} ad ${i+1}"><img src="${m[0]}" width="${m[1]}" height="${m[2]}" loading="lazy" alt="${c.name} ad ${i+1}"></button>`).join('')}</div></div>`).join('');
+box.addEventListener('click',e=>{
+ const a=e.target.closest('.arrows button');
+ if(a){const r=a.closest('.cat').querySelector('.row');r.scrollBy({left:a.dataset.d*r.clientWidth*.8,behavior:'smooth'});return}
+ const b=e.target.closest('.row button');if(b)open(CATS.find(c=>c.id===b.dataset.c),+b.dataset.i);
+});
+box.addEventListener('keydown',e=>{const r=e.target.closest('.row');if(!r)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*r.clientWidth*.8,behavior:'smooth'})}});
+const vb=document.getElementById('vids');
+vb.innerHTML=VIDS.map((m,i)=>`<video src="${m[0]}" poster="${m[1]}" controls playsinline preload="metadata" aria-label="Nutriment video ad ${i+1}"></video>`).join('');
+vb.addEventListener('play',e=>{vb.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+const lb=document.getElementById('lb'),li=document.getElementById('lbi'),lt=document.getElementById('lbt');
+let cur=null,idx=0;
+function show(){li.src=cur.imgs[idx][0];li.alt=cur.name+' ad '+(idx+1);lt.textContent=cur.name+'  '+(idx+1)+' / '+cur.imgs.length}
+function open(c,i){cur=c;idx=i;show();lb.hidden=false;document.body.style.overflow='hidden'}
+function close(){lb.hidden=true;document.body.style.overflow=''}
+function step(d){idx=(idx+d+cur.imgs.length)%cur.imgs.length;show()}
+document.getElementById('lbx').onclick=close;
+document.getElementById('lbp').onclick=()=>step(-1);
+document.getElementById('lbn').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let sx=null;li.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+li.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)step(dx<0?1:-1);sx=null});
+}
+</script>
+
+</html>
